@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWA Maquiagem Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>App de Maquiagem Inteligente</h1>
+
+    <!-- Área da câmera -->
+    <div class="camera-container">
+        <video id="video" autoplay playsinline></video>
+        <!-- Overlay oval -->
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Botão de captura -->
+    <button id="capture">📸 Capturar Foto</button>
+
+    <!-- Canvas oculto apenas para processar a foto -->
+    <canvas id="canvas" width="300" height="400" style="display:none;"></canvas>
+
+    <!-- Resultados -->
+    <div id="results"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
